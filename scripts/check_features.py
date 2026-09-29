@@ -14,6 +14,8 @@ import os
 import re
 import sys
 
+import utils.transport
+import utils.session
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
